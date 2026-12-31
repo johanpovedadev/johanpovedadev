@@ -12,7 +12,7 @@ Open to backend, automation or AI-integration roles: remote, or hybrid in Bogot�
 
 | Project | What it solves | Stack |
 |---|---|---|
-| [AGentVents](https://github.com/johanpovedadev/AGentVents) | Agents that track social media metrics, build sales reports and ask for approval before publishing anything. ~690 automated tests, 80 % coverage gate in CI | Node.js, PostgreSQL, Gemini, FFmpeg |
+| [AGentVents](https://github.com/johanpovedadev/AGentVents) | Agents that track social media metrics, build sales reports and ask for approval before publishing anything. 850+ automated tests, 80 % coverage gate in CI | Node.js, PostgreSQL, Gemini, FFmpeg |
 | [saas-bot](https://github.com/johanpovedadev/saas-bot) | One codebase serves several businesses over WhatsApp: orders for an ice cream shop, bookings for a pilates studio, personal finance | Node.js, Django, Docker |
 | [lion-platform-demo](https://github.com/johanpovedadev/lion-platform-demo) | Multi-tenant CRM API: leads, sales funnel, appointments without double-booking, SQL reports | Java 21, Spring Boot, PostgreSQL, Flyway, JUnit |
 | [trycore-evm-project](https://github.com/johanpovedadev/trycore-evm-project) | API that tells whether a project is late or over budget (Earned Value Management) | Python, FastAPI, SQLAlchemy, PostgreSQL, React |
@@ -59,7 +59,7 @@ Busco un rol de backend, automatización o integración de IA: remoto, o híbrid
 
 | Proyecto | Qué resuelve | Tecnología |
 |---|---|---|
-| [AGentVents](https://github.com/johanpovedadev/AGentVents) | Agentes que miden redes, preparan informes de ventas y piden aprobación antes de publicar. ~690 pruebas automáticas y cobertura mínima de 80 % en la CI | Node.js, PostgreSQL, Gemini, FFmpeg |
+| [AGentVents](https://github.com/johanpovedadev/AGentVents) | Agentes que miden redes, preparan informes de ventas y piden aprobación antes de publicar. 850+ pruebas automáticas y cobertura mínima de 80 % en la CI | Node.js, PostgreSQL, Gemini, FFmpeg |
 | [saas-bot](https://github.com/johanpovedadev/saas-bot) | Un solo código atiende por WhatsApp a varios negocios: pedidos de una heladería, citas de un estudio de pilates y finanzas personales | Node.js, Django, Docker |
 | [lion-platform-demo](https://github.com/johanpovedadev/lion-platform-demo) | API de CRM multi-tenant: prospectos, embudo de ventas, citas sin cruces de horario y reportes en SQL | Java 21, Spring Boot, PostgreSQL, Flyway, JUnit |
 | [trycore-evm-project](https://github.com/johanpovedadev/trycore-evm-project) | API que calcula si un proyecto va atrasado o pasado de presupuesto (Earned Value Management) | Python, FastAPI, SQLAlchemy, PostgreSQL, React |
